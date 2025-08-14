@@ -1,0 +1,10 @@
+console.log(200,"pices", false);
+console.log(190,"alien", true);
+console.log(180,"cow", false);
+console.log(170,"feet", true);
+console.log(200,"knees", false);
+console.log(200,"yam", false);
+console.log(300,"table", false);
+console.log(200,"chair", false);
+console.log(200,"sawdust", false);
+console.log(200,"iron", false);
